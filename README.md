@@ -1,20 +1,38 @@
-# FaydaFix — Partner Counter Companion (Prototype)
+<div align="center">
 
-**FaydaFix** is a lightweight Flutter prototype built for the **KAMA 2026 — FaydaVerse Digital Solutions Enterprise Challenge** (*Failed checks resolved at the counter*).
+# FaydaFix
 
-## What It Solves
-When a citizen's Fayda ID check fails at a bank or partner service counter, staff often lack a guided way to troubleshoot on the spot, forcing citizens to leave without a case number or clear next step. FaydaFix bridges the service counter directly with FaydaVerse's case system and 4-language call center.
+### Partner Counter Companion
 
-## Key Prototype Features (`lib/main.dart`)
-- **4-Language Support:** Amharic (አማርኛ), Afaan Oromoo, Tigrigna (ትግርኛ), and Somali (Soomaali).
-- **Quick Capture:** Scan Fayda QR or enter FIN + citizen mobile number, then select the failure type.
-- **60-Second First-Contact Triage:** Guided counter checklist (scanner check, alternate finger, Face/OTP fallback) to resolve issues in under 45 seconds.
-- **Direct Call Center Escalation:** One-tap routing to the citizen's language queue with encrypted supporting document attachment and Ethiopian data-residency notice.
-- **Unified Case ID & SMS:** Generates a single Case ID (`FDX-2026-84921`) synced across counter and call center, with an automated SMS confirmation in the citizen's chosen language.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Prototype-orange?style=for-the-badge)
 
-## How to Preview
-Copy the contents of `lib/main.dart` and run it directly in [DartPad](https://dartpad.dev/) (Flutter mode).
+</div>
+
+FaydaFix is a Flutter prototype built for the KAMA 2026 FaydaVerse Digital Solutions Enterprise Challenge.
+
+## The problem
+
+When a citizen's Fayda ID check fails at a bank or partner service counter, staff often have no guided way to fix it on the spot. The citizen leaves without a case number and without a clear next step.
+
+## What FaydaFix does
+
+* **Four languages:** Amharic, Afaan Oromoo, Tigrigna and Somali
+* **Quick capture:** Scan the Fayda QR code or enter the FIN and mobile number, then choose the failure type
+* **Guided triage:** A short counter checklist covering scanner check, alternate finger and Face or OTP fallback
+* **Call centre escalation:** One tap routes the case to the citizen's language queue
+* **Unified Case ID:** One case number shared by the counter and the call centre, with an SMS update in the citizen's language
+
+## How to preview
+
+Copy the contents of `lib/main.dart` and run it in [DartPad](https://dartpad.dev/) in Flutter mode.
+
+## Built with
+
+* Flutter and Dart
+* Material 3 design
 
 ## Author
-**Natnael Feyera** — Solo Founder & Technical Lead  
-Application ID: `KAMA-2026-EEE1D64F`
+
+**[Natnael Feyera](https://github.com/natifeyera16-byte)**, solo founder and technical lead.
